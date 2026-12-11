@@ -38,6 +38,6 @@
 
 Mari saling bertukar ide atau berkolaborasi. Anda dapat menemukan saya di:
 
-- **Website:** [tenkuryu.com](https://tenkuryu.com/)
+- **Website:** [tenkuryu.my.id](https://tenkuryu.my.id/)
 - **LinkedIn:** [RaihanPrasetia](https://www.linkedin.com/in/raihan-prasetia)
 - **Email:** raihanprasetia86@gmail.com
